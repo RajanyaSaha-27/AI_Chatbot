@@ -5,7 +5,7 @@ import os
 app = Flask(__name__)
 
 # 🔑 Replace with your Google Gemini API Key
-API_KEY = "AIzaSyB3QVRd_krgygIM4C3Y1kXNMbdolJ1iNeI"
+API_KEY = #Enter api-key
 genai.configure(api_key=API_KEY)
 
 # Load Gemini model
@@ -22,4 +22,5 @@ def chat():
     return jsonify({"reply": response.text})
 
 if __name__ == "_main_":
+
     app.run(debug=True)
